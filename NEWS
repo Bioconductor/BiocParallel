@@ -3,6 +3,9 @@ CHANGES IN VERSION 1.50
 
 BUG FIXES
 
+    o (1.49.2) Stop workers when the bplapply() BPREDO RNG test exits.
+    <https://github.com/Bioconductor/BiocParallel/issues/289>
+
     o (1.49.1) Fix compilation with BH 1.93 by using the Boost.Interprocess
     headers supplied by BH. BiocParallel now requires BH >= 1.90.0.
     <https://github.com/Bioconductor/BiocParallel/issues/290>

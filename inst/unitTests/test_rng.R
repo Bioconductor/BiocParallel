@@ -276,6 +276,7 @@ test_rng_global_and_RNGseed_independent <- function() {
 
 
     bpstart(param)
+    on.exit(bpstop(param), add = TRUE)
     target1 <- unlist(bplapply(1:11, FUN, BPPARAM = param))
     target2 <- unlist(bplapply(1:11, FUN, BPPARAM = param))
     target3 <- unlist(bplapply(1:11, FUN, BPPARAM = param))
